@@ -1,0 +1,135 @@
+.learn-page {
+  display: grid;
+  grid-template-columns: minmax(240px, 320px) 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.learn-page__sidebar {
+  position: sticky;
+  top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.learn-page__group h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+}
+
+.chip-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.chip {
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  background: transparent;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  transition: all 0.2s ease;
+}
+
+.chip:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.chip--active {
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-strong));
+  color: #fff;
+  border: none;
+  box-shadow: 0 10px 20px rgba(99, 102, 241, 0.25);
+}
+
+.mode-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mode-card {
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  background: rgba(99, 102, 241, 0.08);
+  border: 1px solid transparent;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  transition: transform 0.2s ease, border 0.2s ease;
+}
+
+.mode-card strong {
+  font-size: 1rem;
+}
+
+.mode-card span {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+}
+
+.mode-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-accent);
+}
+
+.mode-card--active {
+  background: linear-gradient(135deg, rgba(99, 102, 241, 0.25), rgba(79, 70, 229, 0.35));
+  border-color: var(--color-accent);
+  box-shadow: 0 18px 28px rgba(99, 102, 241, 0.2);
+}
+
+.learn-page__stats {
+  display: grid;
+  gap: 1rem;
+}
+
+.learn-page__main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.learn-page__up-next h3 {
+  margin-top: 0;
+}
+
+.up-next-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.up-next-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: rgba(99, 102, 241, 0.1);
+}
+
+.up-next-item span {
+  color: var(--color-text-secondary);
+}
+
+.up-next-item small {
+  color: var(--color-accent-strong);
+  font-weight: 600;
+}
+
+@media (max-width: 980px) {
+  .learn-page {
+    grid-template-columns: 1fr;
+  }
+
+  .learn-page__sidebar {
+    position: static;
+  }
+}
