@@ -1,0 +1,49 @@
+.status-card {
+  background: var(--color-card);
+  border-radius: 18px;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  border: 1px solid var(--color-border);
+  min-width: 0;
+}
+
+.status-card__header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+}
+
+.status-card__icon {
+  font-size: 1.4rem;
+}
+
+.status-card__value {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+
+.status-card__subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.status-card--blue {
+  box-shadow: 0 16px 30px rgba(99, 102, 241, 0.15);
+}
+
+.status-card--green {
+  box-shadow: 0 16px 30px rgba(34, 197, 94, 0.14);
+}
+
+.status-card--orange {
+  box-shadow: 0 16px 30px rgba(251, 191, 36, 0.18);
+}
+
+.status-card--purple {
+  box-shadow: 0 16px 30px rgba(192, 132, 252, 0.16);
+}
